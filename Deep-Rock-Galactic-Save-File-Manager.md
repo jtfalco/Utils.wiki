@@ -14,6 +14,9 @@ You can set a given folder location by clicking on the button with ellipsis to t
 2. Copy Older over Newer takes the older save file and copies it over the newer save file.
 3. Copy Steam over Xbox/Windows-store-app copies the Steam version save file over the Windows Store App version save file. This method doesn't care about which version is newer or older.
 4. Copy Xbox/Windows over Stream copies the Windows Store App version save file over the Steam version save file. This method doesn't care about which version is newer or older.
+
+***
+
 The Execute button, once clicked, tends to take less than a second to complete its work.  It does not have anything coded in to give you feedback that it is working or done.  It may be possible, if you manage to click it twice in the same second, that you could cause the app to not perform its task when it would have otherwise succeeded.  From what I understand of the code, it seems unlikely this would cause any harm--I believe it would simply close itself when it tried to back up the existing files before it got around to doing its main work.  My recommendation is to check the folders and files yourself to be sure that they were modified at the correct times.  The app uses a method of copying files thorugh Windows that also copies the "created" and "last edited" times for the files.
 
 Whichever of those four options you choose, the resultant files in each folder should have the correct name, and, as the file formats themselves are the same, and Deep Rock Galactic works with those files, it should work whichever way you go.  Please, let me know, if something doesn't work as expected!
