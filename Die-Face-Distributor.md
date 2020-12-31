@@ -1,0 +1,1 @@
+This tool is to help you figure out how to "distribute" die faces on dice so that certain properties of rolling the newly assembled dice can appear.
