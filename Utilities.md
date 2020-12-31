@@ -1,3 +1,9 @@
 Welcome to the Utils wiki!
+
+***
+
 Check out the Die Face Distributor wiki entry
-Check out the Deep Rock Galactic Save File  Manager entry
+
+***
+
+Check out the [Deep Rock Galactic Save File Manager entry](https://github.com/jtfalco/Utils/wiki/Deep-Rock-Galactic-Save-File-Manager)
