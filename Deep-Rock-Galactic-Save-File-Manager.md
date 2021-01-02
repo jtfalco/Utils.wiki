@@ -16,6 +16,12 @@ You can set a given folder location by clicking on the button with ellipsis to t
 2. Copy Older over Newer takes the older save file and copies it over the newer save file.
 3. Copy Steam over Xbox/Windows-store-app copies the Steam version save file over the Windows Store App version save file. This method doesn't care about which version is newer or older.
 4. Copy Xbox/Windows over Stream copies the Windows Store App version save file over the Steam version save file. This method doesn't care about which version is newer or older.
+5. Copy Newest Backup Saves copies save files created in the most recent, before you clicked the Execute button, backup subfolder in your backups folder for the Steam version, for the Windows App Store version, or for both, as indicated.
+6. See #5
+7. See #5
+8. Select a Backup Date + Time... is like 5, except this time, you select a subfolder (instead of automatically using the latest one.)
+9. See 8
+10. See 8
 
 ***
 
